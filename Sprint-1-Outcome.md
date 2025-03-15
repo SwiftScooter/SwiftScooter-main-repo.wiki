@@ -42,11 +42,15 @@ After thorough discussions across five meetings, the project has achieved clear 
 - **Web Prototype**:
   - Utilizes an intuitive and straightforward interface layout with a clear and easy-to-understand user operation flow.
   - Emphasizes effective information presentation and interactive experience, ensuring smooth operation on browsers.
+![5b1a3df801208717aae85c987123ad3e_720](https://github.com/user-attachments/assets/a29c725c-b229-414d-ac64-672a33662050)
+
   
 - **App Prototype**:
   - Designed specifically for mobile user experience with an interface that meets modern aesthetics and usability standards.
   - Maintains consistent interaction styles and functional logic with the web prototype, enabling seamless cross-platform operation.
-  
+![61ac328eafb7245e8e93f23b62b28ef4](https://github.com/user-attachments/assets/dc4d98cd-87d0-4b5f-9f12-87d58504984b)
+
+
 - **Technology Selection**:  
   Preliminary front-end development tools (e.g., Element UI) have been selected to support the implementation of the prototypes and further feature expansion.
 
