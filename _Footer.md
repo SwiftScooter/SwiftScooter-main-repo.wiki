@@ -1,53 +1,46 @@
-Mikuu，以下是经过多次会议讨论后，项目所取得的主要成果总结：
+# Summary of the outcome of the meeting
 
----
+After five meetings of full discussion and research, the project has achieved clear results in the following key aspects, laying a solid foundation for subsequent development and implementation:
 
-# 会议成果总结
+## 1. API design
+- ** Interface Name and Function Confirmation ** : All API names and corresponding functions are determined, covering key modules such as user registration, login, lease order management, payment, problem feedback, and administrator operation.
+- ** Return data structure and data type ** : For each interface, the format and data type of the returned data are planned in detail to ensure the accuracy and efficiency of the front and back end data interaction.
+- ** Unified interface standard ** : A unified specification of interface invocation is established to facilitate subsequent maintenance and expansion.
 
-经过五次会议的充分讨论与研究，项目在以下几个关键方面取得了明确成果，为后续开发与实施打下了坚实的基础：
+2. Database design
+- ** Overall architecture planning ** : Completed the overall architecture design of the database, covering user information, scooter status, rental records, payment records, problem feedback and other core table structures.
+- ** Detailed Field planning ** : Clarify the fields, data types and constraints of each data table to ensure data integrity, consistency and security.
+- ** Functional module support ** : The database design fully supports the functions of the client and management side, and realizes the efficient storage and call of data.
 
-## 1. API 设计
-- **接口名称与功能确认**：确定了所有API名称及其对应的功能，涵盖用户注册、登录、租赁订单管理、支付、问题反馈、管理员操作等关键模块。
-- **返回数据结构与数据类型**：针对每个接口，详细规划了返回数据的格式和数据类型，确保前后端数据交互的准确性与高效性。
-- **统一接口标准**：建立了接口调用的统一规范，便于后续维护和扩展。
+## 3 Functional analysis
+- ** Client functions ** :
+- Account management: registration, login, password reset and other functions.
+- Electric scooter rental: real-time map display, rental order creation and management, rental fee calculation, payment and concessions.
+- Historical records and statistics: lease records query and data statistics.
+- Problem feedback: user feedback, problem submission and tracking.
 
-## 2. 数据库设计
-- **整体架构规划**：完成了数据库整体架构设计，涵盖用户信息、滑板车状态、租赁记录、支付记录、问题反馈等核心表结构。
-- **详细字段规划**：明确各数据表的字段、数据类型及约束条件，确保数据的完整性、一致性和安全性。
-- **功能模块支持**：数据库设计充分支持了用户端和管理端的各项功能，实现了数据的高效存储与调用。
+- ** Management function ** :
+- User management: View user information, maintain accounts, and control permissions.
+- Scooter management: device status update, device add/remove, fee and discount policy configuration.
+- Problem management: problem classification, maintenance assignment and feedback.
+- Income statistics: data visualization and income trend analysis.
+- System management: overall operation parameter configuration and problem priority processing.
 
-## 3. 功能分析
-- **用户端功能**：
-  - 账户管理：注册、登录、密码重置等功能。
-  - 电动滑板车租赁：实时地图显示、租赁订单创建与管理、租赁费用计算、支付与优惠等。
-  - 历史记录与统计：租赁记录查询及数据统计。
-  - 问题反馈：用户反馈、问题提交及跟踪。
-  
-- **管理端功能**：
-  - 用户管理：查看用户信息、账户维护与权限控制。
-  - 滑板车管理：设备状态更新、设备添加/删除、费用与折扣策略配置。
-  - 问题管理：问题分级、维修分配与反馈。
-  - 收入统计：数据可视化与收入趋势分析。
-  - 系统管理：整体运行参数配置及问题优先级处理。
-  
-- **业务逻辑明确**：对各功能模块的业务流程、数据流和交互逻辑进行了详细分析和规划，确保系统功能的完整性和可操作性。
+- ** Clear business logic ** : The business process, data flow and interaction logic of each function module are analyzed and planned in detail to ensure the integrity and operability of the system functions.
 
-## 4. 网页端与 App 端原型
-- **网页端原型**：
-  - 采用直观简洁的界面布局，用户操作流程清晰易懂。
-  - 界面设计注重信息展示与交互体验，确保用户在浏览器端获得流畅体验。
-  
-- **App 端原型**：
-  - 针对移动端用户体验进行了专门设计，界面符合现代审美和使用习惯。
-  - 保持与网页端一致的交互风格与功能逻辑，便于用户跨平台操作。
-  
-- **技术选型**：初步选定了前端开发工具（如Element UI等），为后续原型实现与功能扩展提供支持。
+## 4. Web and App prototypes
+- ** Web side prototype ** :
+- Intuitive and simple interface layout, user operation process is clear and easy to understand.
+- Interface design focuses on information display and interactive experience to ensure smooth user experience on the browser side.
 
-## 5. 其他成果
-- **团队分工明确**：项目成员（诺陈、文浩聂、晨希李、立男欧阳、枫云潭）各司其职，确保开发、测试、文档及前后端工作的高效协同。
-- **技术栈与开发流程规划**：初步确定了项目使用的技术栈和开发流程，为项目的顺利推进与后续维护提供了技术保障。
-- **会议记录与决策文档**：所有讨论内容与决策均有详细记录，为项目后续的需求变更、问题追踪及进度监控提供了重要参考依据。
+- **App prototype ** :
+- Designed specifically for the mobile user experience, the interface conforms to modern aesthetic and usage habits.
+- Maintain the same interaction style and functional logic as the web side, so that users can operate across platforms.
 
----
+- ** Technology selection ** : Front-end development tools (such as Element UI, etc.) were initially selected to provide support for subsequent prototype implementation and functional expansion.
 
-以上成果为项目整体规划与实施提供了系统化的指导，确保在未来开发过程中各模块协同一致，进而实现项目目标。如需进一步讨论或调整，请随时与我沟通。
+## 5. Other results
+- ** Clear division of labor ** : Project members (Nuo Chen, Wen Hao Nie, Chen Xi Li, Li Nan Ouyang, Feng Yuntan) perform their respective duties to ensure efficient coordination of development, testing, documentation and front and back end work.
+- ** Technology stack and development process planning ** : preliminarily determined the technology stack and development process used by the project, providing technical support for the smooth promotion and subsequent maintenance of the project.
+- ** Meeting minutes and decision documents ** : All discussions and decisions are recorded in detail, which provides an important reference for the subsequent requirements changes, problem tracking and progress monitoring of the project.
+
