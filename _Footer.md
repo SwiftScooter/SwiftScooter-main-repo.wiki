@@ -1,57 +1,89 @@
-# Meeting Outcomes Summary
+# Project Plan Summary
 
-After thorough discussions across five meetings, the project has achieved clear outcomes in several key areas, laying a solid foundation for subsequent development and implementation.
+## 1. Introduction
+This project aims to develop a robust multi-site electric scooter rental system. The system encompasses comprehensive functionalities for both customer and management sides, ensuring a seamless rental experience and efficient administrative control.
 
-## 1. API Design
-- **Confirmation of API Names and Functions**:  
-  All API names and their corresponding functionalities have been defined, covering critical modules such as user registration, login, rental order management, payment, issue feedback, and administrative operations.
-- **Return Data Structures and Data Types**:  
-  For each API, the format of the return data and the data types have been meticulously planned to ensure accurate and efficient data exchange between the front-end and back-end.
-- **Unified API Standards**:  
-  A unified specification for API calls has been established, facilitating streamlined maintenance and future expansion.
+## 2. Objectives
+- **Develop a Unified System:** Integrate user account management, real-time scooter tracking, rental operations, and payment processing.
+- **Ensure System Reliability:** Implement a scalable architecture supported by a robust API and secure database design.
+- **Enhance User Experience:** Deliver intuitive web and mobile prototypes that meet modern usability standards.
+- **Streamline Administrative Operations:** Provide comprehensive management tools for user, device, and revenue monitoring.
 
-## 2. Database Design
-- **Overall Architecture Planning**:  
-  The complete database architecture has been designed, encompassing core table structures for user information, scooter status, rental records, payment records, and issue feedback.
-- **Detailed Field Specifications**:  
-  Each table's fields, data types, and constraints have been clearly defined to ensure data integrity, consistency, and security.
-- **Support for Functional Modules**:  
-  The database design effectively supports both customer and administrative functionalities, ensuring efficient data storage and retrieval.
-
-## 3. Functional Analysis
-- **Customer-Side Features**:
-  - **Account Management**: Registration, login, password reset, and other related functions.
-  - **Electric Scooter Rental**: Real-time map display, creation and management of rental orders, rental fee calculations, payment processing, and discount application.
-  - **Historical Records and Statistics**: Viewing rental history and analyzing usage data.
-  - **Issue Feedback**: Submission and tracking of user-reported issues.
+## 3. Scope of Work
+- **API Design:**  
+  Define all API endpoints, their functionalities, and detailed data structures to facilitate seamless interaction between the front-end and back-end.
   
-- **Management-Side Features**:
-  - **User Management**: Viewing user information, account maintenance, and permission control.
-  - **Scooter Management**: Updating scooter statuses, adding or removing scooters, and configuring fees and discount strategies.
-  - **Issue Management**: Prioritization, assignment, and resolution feedback for reported issues.
-  - **Revenue Statistics**: Data visualization and analysis of rental revenue trends.
-  - **System Management**: Configuration of overall system parameters and prioritization of issue resolution.
+- **Database Design:**  
+  Create an overall database architecture with detailed schema, including table structures, field definitions, and constraints that ensure data integrity and security.
   
-- **Clear Business Logic**:  
-  Detailed analysis and planning of the business processes, data flows, and interaction logic across all functional modules have been conducted to ensure the system’s integrity and operability.
-
-## 4. Web and App Prototypes
-- **Web Prototype**:
-  - Utilizes an intuitive and straightforward interface layout with a clear and easy-to-understand user operation flow.
-  - Emphasizes effective information presentation and interactive experience, ensuring smooth operation on browsers.
+- **Functional Analysis:**  
+  Analyze and document the system's features on both customer and management sides, including account management, scooter rental operations, payment processing, and issue feedback.
   
-- **App Prototype**:
-  - Designed specifically for mobile user experience with an interface that meets modern aesthetics and usability standards.
-  - Maintains consistent interaction styles and functional logic with the web prototype, enabling seamless cross-platform operation.
+- **Web and Mobile Prototypes:**  
+  Develop high-fidelity prototypes for the web and app interfaces, ensuring consistent user experience and efficient navigation across platforms.
   
-- **Technology Selection**:  
-  Preliminary front-end development tools (e.g., Element UI) have been selected to support the implementation of the prototypes and further feature expansion.
+- **Additional Areas:**  
+  Finalize the technical stack and development process, define team roles and responsibilities, and establish clear project milestones.
 
-## 5. Additional Outcomes
-- **Clear Team Responsibilities**:  
-  All project members—NuoChen, Wenhao Nie, Chenxi Li, Linyan Ouyang, and Fengyuntan—have clearly defined roles, ensuring efficient collaboration across development, testing, documentation, and front-end/back-end operations.
-- **Technical Stack and Development Process Planning**:  
-  The project’s technical stack and development process have been preliminarily established, providing technical assurance for smooth project progression and ongoing maintenance.
-- **Meeting Records and Decision Documentation**:  
-  Detailed records of all discussions and decisions have been maintained, serving as critical references for future requirement changes, issue tracking, and progress monitoring.
+## 4. Deliverables
+- **API Documentation:**  
+  Comprehensive documentation of all API endpoints, including request/response formats and data type specifications.
+  
+- **Database Schema:**  
+  Detailed design documents outlining the database structure, relationships, and integrity constraints.
+  
+- **Functional Analysis Report:**  
+  A thorough report detailing both customer and management functionalities and business process flows.
+  
+- **Prototype Designs:**  
+  Interactive prototypes for both web and mobile platforms that illustrate the planned user interfaces and user interactions.
+  
+- **Technical Stack & Process Guidelines:**  
+  Documentation on selected technologies, development frameworks, and project management methodologies.
+  
+- **Meeting Records & Decision Logs:**  
+  Consolidated records of discussions and decisions made during project meetings.
 
+## 5. Project Phases and Timeline
+- **Phase 1: Requirements Analysis & Functional Specification**  
+  *Milestone:* Comprehensive documentation of user requirements and functional needs.
+  
+- **Phase 2: API and Database Design**  
+  *Milestone:* Finalization of API endpoints and complete database schema design.
+  
+- **Phase 3: Prototype Development**  
+  *Milestone:* Delivery of interactive web and app prototypes for review and validation.
+  
+- **Phase 4: Technical Stack Finalization & Implementation**  
+  *Milestone:* Confirmation of technology selection and commencement of development based on defined roles.
+  
+- **Phase 5: Testing, Iteration & Deployment**  
+  *Milestone:* Rigorous testing, iterative refinements, and final deployment of the system.
+
+*Note:* Each phase includes regular review meetings with durations exceeding two hours, ensuring thorough discussion and effective planning.
+
+## 6. Team Structure and Responsibilities
+- **NuoChen (cn):** Backend Development  
+- **Wenhao Nie (nwh):** Documentation and Project Coordination  
+- **Chenxi Li (lcx):** Mobile (Android) Application Development  
+- **Linyan Ouyang (oyln):** Testing and Quality Assurance  
+- **Fengyuntan (tfy):** Web Frontend Development
+
+## 7. Technical Approach
+- **API Integration:**  
+  Establish a unified and secure API architecture to support all functionalities.
+  
+- **Scalable Database Design:**  
+  Develop a scalable database schema to handle high volumes of transactional data while ensuring data integrity.
+  
+- **User-Centric Prototyping:**  
+  Design and validate interactive prototypes for both web and mobile interfaces, focusing on ease of use and aesthetic consistency.
+  
+- **Agile Development Process:**  
+  Follow an agile methodology with iterative development, regular stand-up meetings, and continuous integration to adapt quickly to changes.
+
+## 8. Next Steps
+- Finalize and circulate detailed API and database design documents.
+- Develop detailed wireframes and interactive prototypes for web and mobile platforms.
+- Confirm the technical stack and development tools.
+- Schedule subsequent review meetings to monitor progress and incorporate feedback.
