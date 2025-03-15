@@ -1,1 +1,118 @@
-。
+# Meeting Minutes and Attendance
+
+This document summarizes the key discussion points, outcomes, and attendance for the five meetings held during the project planning phase. Each session was attended by all core team members.
+
+---
+
+## Meeting 1
+
+**Duration:** Approximately 2 hours and 30 minutes
+
+**Attendees:**  
+- NuoChen (Backend Development)  
+- Wenhao Nie (Documentation & Coordination)  
+- Chenxi Li (Android Application Development)  
+- Linyan Ouyang (Testing & Support)  
+- Fengyuntan (Web Frontend Development)  
+
+**Key Discussion Points:**  
+- **CW1 Requirements & Submission Timeline:** Detailed discussion on the specific requirements and milestone deadlines, including the sequence of deliverables.  
+- **Project Backlog – Sheet 2, Item 18:** Clarified the content related to project backlog item 18, addressing functionality specifics.  
+- **Scooter Rental Methods:** Explored different rental options such as on-demand versus reserved locking, including optimal locking durations and station-based rental considerations.  
+- **User vs. Administrator Functionality:** Outlined the key functionalities for both customer (e.g., account management, real-time scooter tracking, rental, and payment) and administrator (e.g., user and device management, revenue monitoring) sides.
+
+**Outcomes:**  
+- Established the initial scope and timeline for key deliverables.  
+- Identified and recorded primary concerns regarding rental method specifications.
+
+---
+
+## Meeting 2
+
+**Duration:** Approximately 2 hours and 45 minutes
+
+**Attendees:**  
+- NuoChen  
+- Wenhao Nie  
+- Chenxi Li  
+- Linyan Ouyang  
+- Fengyuntan  
+
+**Key Discussion Points:**  
+- **Station Determination & Scheduling:** Discussed the concept of multiple rental stations versus a single station model.  
+- **Booking & Pre-Reservation Strategies:** Debated whether to use a locking mechanism for reservations and the implications for booking intervals and cancellation policies.  
+- **Operational Workflow:** Reviewed how different rental processes (e.g., same-site borrowing and returning) would impact both customer convenience and system operations.
+
+**Outcomes:**  
+- Confirmed the multi-station approach with a “where you borrow is where you return” policy.  
+- Outlined preliminary pre-reservation policies including potential fees and cancellation charges.
+
+---
+
+## Meeting 3
+
+**Duration:** Approximately 2 hours and 40 minutes
+
+**Attendees:**  
+- NuoChen  
+- Wenhao Nie  
+- Chenxi Li  
+- Linyan Ouyang  
+- Fengyuntan  
+
+**Key Discussion Points:**  
+- **Multi-Site Rental Logic:** Finalized the concept of multiple sites with site-specific borrowing and returning rules.  
+- **Reservation Locking Mechanism:** Explored the pros and cons of a reservation locking system, discussing time slots and potential overlaps.  
+- **Additional Functional Requirements:** Reviewed customer account management, feedback submission, and administrative oversight processes.  
+- **Unregistered User Handling:** Addressed the process by which station staff can manually create orders for unregistered users.
+
+**Outcomes:**  
+- Agreed on a unified multi-site model.  
+- Defined initial guidelines for reservation locking and its integration with the overall system.
+
+---
+
+## Meeting 4
+
+**Duration:** Approximately 3 hours
+
+**Attendees:**  
+- NuoChen  
+- Wenhao Nie  
+- Chenxi Li  
+- Linyan Ouyang  
+- Fengyuntan  
+
+**Key Discussion Points:**  
+- **Database Architecture & Schema:** Reviewed and finalized the database design, including the necessary tables for user data, scooter management, rental orders, and payment records.  
+- **User Payment Logic:** Detailed the payment process, emphasizing “pay-first” for both regular and guest users, and discussed policies regarding additional charges for extended usage.  
+- **Data Integrity & Field Specifications:** Determined field types, constraints, and additional information such as deposit and identity verification details.
+
+**Outcomes:**  
+- Completed the database schema design with a clear outline of all required tables and relationships.  
+- Established the payment flow and related business rules to support secure and efficient transactions.
+
+---
+
+## Meeting 5
+
+**Duration:** Approximately 2 hours and 50 minutes
+
+**Attendees:**  
+- NuoChen  
+- Wenhao Nie  
+- Chenxi Li  
+- Linyan Ouyang  
+- Fengyuntan  
+
+**Key Discussion Points:**  
+- **API Design & Finalization:** Reviewed and confirmed all API endpoints, including naming conventions, request/response formats, and data type specifications.  
+- **Database Field Revalidation:** Revisited the database design to ensure consistency between API requirements and data storage specifications.  
+- **Comprehensive Integration Planning:** Ensured that all functionalities—from user account management to real-time scooter monitoring—were coherently integrated into both web and mobile prototypes.
+- **Payment System Clarification:** Reconfirmed the “pay-first, use-after” logic for both standard and extended rental periods.
+
+**Outcomes:**  
+- Finalized API documentation with clearly defined endpoints and data structures.  
+- Revalidated database fields to align with the comprehensive system requirements.  
+- Solidified the integration approach for web and app platforms, setting the stage for development.
+
