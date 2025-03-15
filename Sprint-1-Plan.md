@@ -1,5 +1,3 @@
-# Project Plan Summary
-
 ## 1. Introduction
 This project aims to develop a robust multi-site electric scooter rental system. The system encompasses comprehensive functionalities for both customer and management sides, ensuring a seamless rental experience and efficient administrative control.
 
