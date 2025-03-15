@@ -1,4 +1,4 @@
-### **Home – SwiftScooter Project Wiki** 🚀  
+## **Home – SwiftScooter Project Wiki** 🚀  
 
 #### **Welcome to the SwiftScooter Project Wiki!**  
 This wiki serves as the central knowledge hub for the **SwiftScooter e-scooter rental platform**. Here, you will find essential project documentation, development guidelines, and collaboration resources.  
