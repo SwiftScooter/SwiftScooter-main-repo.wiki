@@ -9,7 +9,7 @@ After thorough discussions across five meetings, the project has achieved clear 
   For each API, the format of the return data and the data types have been meticulously planned to ensure accurate and efficient data exchange between the front-end and back-end.
 - **Unified API Standards**:  
   A unified specification for API calls has been established, facilitating streamlined maintenance and future expansion.
-![image](https://github.com/user-attachments/assets/521eed63-0279-4a1f-ba2d-5ded640b7cce)
+![image](https://github.com/user-attachments/assets/405ad9f8-bfaf-48e6-ae4a-0314985f6ad5)
 
 ## 2. Database Design
 - **Overall Architecture Planning**:  
