@@ -1,8 +1,8 @@
 # Summary of the third meeting
 
 ## Last problem confirmed
-1. ✅ Select the multi-site mode
-2. ✅ Determine the "which site borrows, which site returns" rule
+1. Select the multi-site mode
+2. Determine the "which site borrows, which site returns" rule
 
 ## Function improvement and update
 
@@ -14,10 +14,10 @@
 3. Complete subsequent operations onsite
 
 #### Lease optimization
-- ** Long-term rental options **
+- **Long-term rental options**
 1. Monthly rental service
 2. Weekly rental service
-- ** Preferential policies **
+- **Preferential policies**
 1. Long-term lease discount
 2. Hierarchical preferential stall design
 
@@ -31,7 +31,7 @@
 2. Email modification function (to be discussed later)
 
 ### Delete function
-- ❌ Removes the manual authentication on the administrator
+- Removes the manual authentication on the administrator
 
 ## Next work plan
 - Focus: Database design
