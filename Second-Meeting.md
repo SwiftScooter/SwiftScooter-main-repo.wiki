@@ -3,19 +3,19 @@
 ## Site and scheduling plan discussion
 
 ### Initial proposal
-- **LCX Proposal **: Where to borrow, Where to pay
-- **CN Proposal **: Balanced number of vehicles at the end of each day (consistent number of stations)
+- **LCX Proposal**: Where to borrow, Where to pay
+- **CN Proposal**: Balanced number of vehicles at the end of each day (consistent number of stations)
 
 ### Finalize the scheme
 
 #### site display mode
-1. ** List form **
+1. **List form**
 - Displays multiple sites
 - Click the button to display the pop-up window
 - Displays the vehicle ID
 - Support reservation function
 
-2. ** Map form **
+2. **Map form**
 - Site location displayed on the map
 - Click to display the vehicle information in the station
 - Where you borrow, where you pay
@@ -30,10 +30,10 @@
 - Front-end framework proposal: Element UI
 
 ## Next work arrangement
-1. ** Function list refinement **
+1. **Function list refinement**
 - Responsible person: Chen Nuo
 
-2. ** Database design **
+2. **Database design**
 - Responsible person: Ouyang Linan
 
 ## Problem to be confirmed (ask ZHY)
