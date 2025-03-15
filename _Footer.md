@@ -1,26 +1,28 @@
-以下是五次会议的出席人员和会议持续时间：
+# Minutes
 
-会议出席人员（全员参加）
-	•	诺陈（cn） - 主要负责后端开发
-	•	文浩聂（nwh） - 主要负责文档编写
-	•	晨希李（lcx） - 主要负责安卓软件开发
-	•	立男欧阳（oyln） - 主要负责测试与支援
-	•	枫云潭（tfy） - 主要负责Web前端开发
+## Meeting Attendees (all participants)
 
-⸻
+** * Nuo Chen (cn) ** - Mainly responsible for back-end development
+** * Hao Nie Wen (nwh) ** - Mainly responsible for documentation
+** * Chen Xi Li (lcx) ** - Mainly responsible for Android software development
+** * oyln ** - Mainly responsible for testing and support
+** * Feng Yuntan (tfy) ** - Mainly responsible for Web front-end development
 
-会议持续时间
-	1.	第一次会议：会议时长约 2小时30分钟
-	•	主要讨论 滑板车租赁方式、预订方式、费用问题，以及 确定用户端与管理员端的核心功能。
-	2.	第二次会议：会议时长约 2小时45分钟
-	•	主要讨论 站点确定、调度方式、数据库设计的初步规划，以及 未登录用户的使用流程。
-	3.	第三次会议：会议时长约 2小时40分钟
-	•	主要讨论 多站点模式、锁定预定方式、账户管理及访客用户订单处理方式，确定 数据库设计的具体细节。
-	4.	第四次会议：会议时长约 3小时
-	•	主要讨论 数据库表结构、支付逻辑（先付后用）、押金制度，以及 技术栈的最终确认。
-	5.	第五次会议：会议时长约 2小时50分钟
-	•	主要讨论 API设计（接口名称、返回数据、字段类型）、数据库字段确认，并 再次明确用户支付逻辑。
+---
 
-⸻
+## Duration of the meeting
 
-如果你还需要进一步调整或补充信息，随时告诉我！
+1. ** First Meeting ** : The meeting lasts approximately 2 hours and 30 minutes
+* Mainly discuss ** scooter rental methods, booking methods, cost issues **, and ** determine the core functions of the client and administrator **.
+
+2. ** Second Meeting ** : The meeting will last approximately 2 hours and 45 minutes
+* Mainly discusses ** site determination, scheduling mode, preliminary planning of database design **, and ** the use process of non-logged users **.
+
+3. ** 3rd Meeting ** : The meeting will last approximately 2 hours and 40 minutes
+* Mainly discusses ** multi-site mode, lock booking mode, account management and guest user order processing mode **, and determines the specific details of ** database design **.
+
+4. ** 4th Meeting ** : The meeting will last about 3 hours
+* Mainly discusses ** database table structure, payment logic (pay now, use later), deposit system **, and the final confirmation of ** technology stack **.
+
+5. ** 5th Meeting ** : The meeting will last approximately 2 hours and 50 minutes
+* Mainly discuss **API design (interface name, return data, field type), database field confirmation **, and ** once again clarify the user payment logic **.
