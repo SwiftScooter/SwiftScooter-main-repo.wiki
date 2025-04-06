@@ -41,6 +41,7 @@ Through continued development efforts and coordination across four team meetings
 ### Server Setup and Deployment
 - **Backend Service Deployment**: The backend was successfully deployed on the staging server, with environment variables, database access, and routing configured.
 - **Deployment Script Automation**: CI/CD pipeline for basic deployment was drafted, enabling rapid push-to-deploy iterations.
+![image](https://github.com/user-attachments/assets/7a14c1b7-a62c-4712-b39a-aa9fe41b560c)
 
 ### System Testing
 - **Manual Testing**: Key workflows including user login, order submission, and station management were tested on both desktop and mobile.
