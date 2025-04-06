@@ -116,3 +116,78 @@ This document summarizes the key discussion points, outcomes, and attendance for
 - Revalidated database fields to align with the comprehensive system requirements.  
 - Solidified the integration approach for web and app platforms, setting the stage for development.
 
+---
+
+## Meeting 6
+
+**Duration:** 2 hours and 35 minutes
+
+**Attendees:**
+
+- NuoChen
+
+- Wenhao Nie
+
+- Chenxi Li
+
+- Linyan Ouyang
+
+- Fengyuntan
+
+**Key Discussion Points:**
+
+- **Frontend-Backend Interface Standardization:** Finalized the communication protocols and data formats between frontend and backend systems, ensuring consistent data exchange and error handling.
+
+- **Real-Time Scooter Tracking:** Discussed technical approaches for implementing live location tracking using GPS, WebSockets, and periodic updates.
+
+- **User Notification System:** Planned the notification framework for key events such as reservation confirmation, rental expiry, and payment alerts via push and in-app messaging.
+
+- **Testing Plan Drafting:** Outlined preliminary strategies for system testing, including unit, integration, and user acceptance testing (UAT).
+
+**Outcomes:**
+
+- Established standardized frontend-backend API interaction format.
+
+- Chose GPS polling combined with WebSocket for real-time tracking.
+
+- Confirmed the types and triggers for user notifications.
+
+- Created a draft of the comprehensive testing plan and responsibilities.
+
+---
+
+**Meeting 7**
+
+**Duration:** 2 hours and 20 minutes
+
+**Attendees:**
+
+- NuoChen
+
+- Wenhao Nie
+
+- Chenxi Li
+
+- Linyan Ouyang
+
+- Fengyuntan
+
+**Key Discussion Points:**
+
+- **Security & Data Privacy:** Evaluated security measures such as HTTPS, token-based authentication, and data encryption, ensuring compliance with data protection standards.
+
+- **System Monitoring & Logging:** Planned infrastructure for monitoring performance, error tracking, and maintaining audit logs for administrative oversight.
+
+- **Deployment Strategy:** Discussed CI/CD pipeline setup, environment separation (dev, staging, production), and version control policies.
+
+- **Post-Launch Support & Maintenance:** Assigned responsibilities for bug tracking, user feedback collection, and periodic system updates.
+
+**Outcomes:**
+
+- Finalized core security protocols and user data handling guidelines.
+
+- Outlined logging and monitoring components to be integrated.
+
+- Confirmed deployment strategy with clear CI/CD stages.
+
+- Defined post-launch roles and support workflow for the team.
