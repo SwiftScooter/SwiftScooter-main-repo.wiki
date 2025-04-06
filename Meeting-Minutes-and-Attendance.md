@@ -156,7 +156,7 @@ This document summarizes the key discussion points, outcomes, and attendance for
 
 ---
 
-**Meeting 7**
+## Meeting 7
 
 **Duration:** 2 hours and 20 minutes
 
