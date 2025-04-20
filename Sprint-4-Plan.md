@@ -89,4 +89,4 @@
 - Ensure all compliance and security requirements are met
 - Ready the system for public launch
 
-**Estimated Duration:** 3 weeks
+**Estimated Duration:** 2 weeks
