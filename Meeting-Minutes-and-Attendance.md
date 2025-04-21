@@ -191,3 +191,65 @@ This document summarizes the key discussion points, outcomes, and attendance for
 - Confirmed deployment strategy with clear CI/CD stages.
 
 - Defined post-launch roles and support workflow for the team.
+
+## Meeting 8
+
+**Duration:** 2 hours and 40 minutes
+
+**Attendees:**
+- NuoChen
+- Wenhao Nie
+- Chenxi Li
+- Linyan Ouyang
+- Fengyuntan
+
+**Key Discussion Points:**
+
+- **Sprint 3 Progress Review:** Detailed assessment of current development status across all platforms.   Frontend team reported completion of Feedback.  vue and significant progress on Discounts.  vue and Pricing.  vue interfaces.   Backend team demonstrated completed API endpoints for both user and admin functionalities.
+
+- **GPS Coordinate System Challenge:** Technical discussion regarding the coordinate offset issue between WGS-84 and GCJ-02 systems affecting map accuracy in mainland China.   Team evaluated multiple solutions including client-side versus server-side coordinate conversion.
+
+- **Android Development Architecture:** Presentation and approval of the MVVM architecture implementation for the mobile application, including detailed component interactions and data flow diagrams.
+
+- **Order Creation Time Synchronization:** Addressed the time discrepancy issue in order creation due to network delays.   Evaluated several potential solutions including server-side time calibration and client-server time synchronization protocols.
+
+- **Testing Strategy for Sprint 3 Deliverables:** Outlined comprehensive testing approaches for new features, with emphasis on discount logic validation, order flow testing, and security verification.
+
+**Outcomes:**
+- Approved solution for GPS coordinate conversion, choosing to implement WGS-84 to GCJ-02 transformation to ensure accurate location services.
+- Established backend logic modifications to handle order time calibration within acceptable tolerance ranges.
+- Created detailed testing schedule with assigned responsibilities for all Sprint 3 features.
+- Approved final UI designs for Discounts.  vue and mobile order management interfaces.
+
+---
+
+## Meeting 9
+
+**Duration:** 2 hours and 55 minutes
+
+**Attendees:**
+- NuoChen
+- Wenhao Nie
+- Chenxi Li
+- Linyan Ouyang
+- Fengyuntan
+
+**Key Discussion Points:**
+
+- **Sprint 3 Completion Assessment:** Comprehensive review of all Sprint 3 deliverables.   Frontend team demonstrated completed data visualization components including daily/weekly charts and map visualization features.   Android team showcased functioning mobile interfaces for scooter location, order management, and user feedback submission.
+
+- **Backend Logging System Enhancement:** Detailed discussion on the interceptor compatibility issue affecting the new logging system.   Team evaluated code modifications needed to ensure request parameter compatibility with existing controllers.
+
+- **Discount Management System:** In-depth review of the complex discount logic implementation, addressing priority conflict concerns and establishing clear rules for discount application precedence.
+
+- **Sprint 3 Presentation Preparation:** Outlined key points for the upcoming Sprint 3 presentation, assigning speaking roles and preparing demonstration sequences for different platform features.
+
+- **Sprint 4 Planning Initiation:** Preliminary discussion of Sprint 4 objectives, including email notification system, enhanced map interactions, and user group verification features.
+
+**Outcomes:**
+- Resolved backend logging interceptor issue with agreed-upon code modifications to maintain parameter compatibility.
+- Finalized discount priority logic with clear documentation of precedence rules.
+- Established Sprint 3 presentation structure with assigned responsibilities.
+- Created initial Sprint 4 task breakdown with preliminary estimates and dependencies.
+- Approved dark mode implementation for Android application.
+- Compiled comprehensive list of remaining challenges to address in Sprint 4, including email integration, final UI polish, and extended testing requirements.
